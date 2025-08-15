@@ -1,0 +1,105 @@
+# Business Proposal Template
+
+**Project:** {{TITLE}}
+**Workitem ID:** {{WORKITEM_NUMBER}}
+**Date:** {{DATE}}
+
+---
+
+## Executive Summary
+
+This proposal outlines the requirements and approach for {{TITLE}}.
+
+**Project Owner:** {{OWNER}}
+**Current Status:** {{STATUS}}
+**Priority Level:** {{PRIORITY}}
+**Progress:** {{PROGRESS}}%
+
+---
+
+## Project Overview
+
+**Start Date:** {{START_DATE}}
+**End Date:** {{END_DATE}}
+**Duration:** {{QUANTIFICATION}}
+**Created By:** {{CREATED_BY}}
+
+### Scope and Requirements
+
+The project involves the following key components:
+{{LINKED_ITEMS}}
+
+### Current Comments and Notes
+
+{{COMMENTS}}
+
+---
+
+## AI Analysis
+
+{{AI_ANALYSIS}}
+
+{{ATTACHMENT_CONTENT}}
+
+---
+
+## Timeline and Deliverables
+
+Based on the current status of "{{STATUS}}" and {{PROGRESS}}% completion, we propose the following timeline:
+
+1. **Phase 1:** Requirements Analysis
+2. **Phase 2:** Development and Implementation
+3. **Phase 3:** Testing and Quality Assurance
+4. **Phase 4:** Deployment and Go-Live
+
+---
+
+## Resource Allocation
+
+**Primary Owner:** {{OWNER}}
+**Team Dependencies:** {{LINKED_ITEMS}}
+
+---
+
+## Risk Assessment
+
+Priority Level: {{PRIORITY}}
+Current Progress: {{PROGRESS}}%
+
+---
+
+## Next Steps
+
+1. Review and approve this proposal
+2. Finalize resource allocation
+3. Begin implementation according to timeline
+4. Regular progress reviews and updates
+
+---
+
+## Conclusion
+
+This proposal provides a comprehensive approach to successfully complete {{TITLE}} within the specified timeline and resource constraints.
+
+**Contact:** {{OWNER}}
+**Generated:** {{DATE}}
+
+---
+
+## Available Template Variables
+
+You can use these variables in your custom templates:
+- {{TITLE}} - Project title/description
+- {{WORKITEM_NUMBER}} - Workitem identifier
+- {{DATE}} - Current date
+- {{OWNER}} - Project owner
+- {{STATUS}} - Current status
+- {{PRIORITY}} - Priority level
+- {{PROGRESS}} - Progress percentage
+- {{START_DATE}} - Project start date
+- {{END_DATE}} - Project end date
+- {{QUANTIFICATION}} - Project duration
+- {{CREATED_BY}} - Created by user
+- {{LINKED_ITEMS}} - Related items/components
+- {{COMMENTS}} - Project comments
+- {{AI_ANALYSIS}} - AI-generated analysis
